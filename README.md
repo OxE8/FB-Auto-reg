@@ -26,7 +26,8 @@ fb-creator/
 ## Install
 
 ```bash
-pkg install python   # Termux
+git clone --depth=1 https://github.com/OxE8/FB-Auto-reg
+cd FB-Auto-reg
 pip install -r requirements.txt
 ```
 
